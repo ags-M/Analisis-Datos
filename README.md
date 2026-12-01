@@ -1,5 +1,5 @@
 
-# 📊 Análisis de Datos con Python
+# 📊 Análisis de Datos con Python 💻⚕️
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos utilizando Python.
 
