@@ -1,4 +1,21 @@
+
 # 📊 Análisis de Datos con Python
 
-Portafolio de aprendizaje de Alejandro Gustavo Sabatini.
-Estructura: 3 niveles (Inicial, Intermedio, Avanzado) con 40 ejercicios cada uno.
+Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos utilizando Python.
+
+## 🎯 Objetivo
+Adquirir competencias sólidas en programación y análisis de datos, con el fin de aplicarlas en el sector salud y desarrollar proyectos freelance.
+
+## 📁 Estructura del Repositorio
+El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácticos cada uno:
+
+- **01_Nivel_Inicial/**: Fundamentos de Python, Pandas, limpieza básica de datos y visualización simple.
+- **02_Nivel_Intermedio/**: Filtrado avanzado, agrupación, transformación, fusión de datos y reportes.
+- **03_Nivel_Avanzado/**: Análisis exploratorio, series temporales, automatización, Machine Learning básico y proyecto final integrador.
+
+## 🛠️ Cómo ejecutar los ejercicios
+1. Clonar el repositorio.
+2. Crear y activar el entorno virtual:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
