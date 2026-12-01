@@ -89,4 +89,4 @@
 
 # Ejercicio 119: Cargar el modelo guardado desde el archivo y usarlo para hacer predicciones sobre datos nuevos y nunca antes vistos.
 
-# Ejercicio 120: Documentar y estructurar un Proyecto Final Integrador (desde la carga de datos hasta la predicción) listo para ser publicado en el portafolio de GitHub.
+# Ejercicio 120: Documentar y estructurar un Proyecto Final Integrador (desde la carga de datos hasta la predicción) listo para ser publicado en el portafolio de GitHub.# Enunciados actualizados - Diciembre 2026
