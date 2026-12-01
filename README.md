@@ -21,5 +21,19 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
    source venv/bin/activate
 <img width="1123" height="794" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
 
+## 🛠️ Herramientas para el Manejo de Datos en Linux
+
+| Herramienta                       | Qué hace                                | Cuándo usarla                          |
+|:----------------------------------|:----------------------------------------|:---------------------------------------|
+| 📊 **LibreOffice Calc**           | Abre y edita archivos `.xlsx` y `.csv`  | Ver/editar datos visualmente           |
+| 🐍 **Python + Pandas**            | Lee, procesa y exporta `.csv`/`.xlsx`   | Análisis automático y repetitivo       |
+| 🐧 **Comandos Linux** (`awk`)     | Procesan archivos de texto/CSV rápido   | Tareas simples en terminal             |
+
+
+
+
+
+
+
    
 
