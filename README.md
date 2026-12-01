@@ -19,6 +19,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
    ```bash
    python3 -m venv venv
    source venv/bin/activate
+<img width="1123" height="794" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
 
-   <img width="1123" height="794" alt="Data_Science" src="https://github.com/user-attachments/assets/2dce2220-d77c-4643-b54e-4c5723facde8" />
+   
 
