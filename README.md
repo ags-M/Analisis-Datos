@@ -1,4 +1,4 @@
-<img width="625" height="275" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/96e3dedc-df28-48e8-827a-d5ab855c5b08" />
+
 
 # 📊 Análisis de Datos con Python 💻⚕️
 
