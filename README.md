@@ -28,6 +28,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 | 📊 **LibreOffice Calc**           | Abre y edita archivos `.xlsx` y `.csv`  | Ver/editar datos visualmente           |
 | 🐍 **Python + Pandas**            | Lee, procesa y exporta `.csv`/`.xlsx`   | Análisis automático y repetitivo       |
 | 🐧 **Comandos Linux** (`awk`)     | Procesan archivos de texto/CSV rápido   | Tareas simples en terminal             |
+
 :----------------------------------------------------------------------------------------------------------------------:
 
 Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/)
