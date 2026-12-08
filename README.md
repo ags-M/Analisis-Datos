@@ -1,3 +1,4 @@
+<img width="625" height="275" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/96e3dedc-df28-48e8-827a-d5ab855c5b08" />
 
 # 📊 Análisis de Datos con Python 💻⚕️
 
@@ -49,6 +50,7 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 
 
 
+<img width="625" height="275" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
 
 
 
