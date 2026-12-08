@@ -47,6 +47,10 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 
 
 
+
+
+
+
 Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13-
 [Debian](https://www.debian.org/index.es.html)
 
