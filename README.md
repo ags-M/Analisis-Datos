@@ -1,5 +1,6 @@
 
 
+
 # 📊 Análisis de Datos con Python 💻⚕️
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos utilizando Python.
@@ -54,7 +55,7 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 
 
 
-
+<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/24de2316-780e-4b52-84ab-5ddcdae73e35" />
 
 
 
