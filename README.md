@@ -40,6 +40,8 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 <img width="128" height="128" alt="mysql-logo-1" src="https://github.com/user-attachments/assets/638c0967-289f-4327-b22b-a3ba8cadb291" />
 
 
+
+
 Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13-
 [Debian](https://www.debian.org/index.es.html)
 
