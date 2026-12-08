@@ -22,7 +22,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
    source venv/bin/activate
 
 <div align="center">  
-<img width="561" height="415" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
+<img width="540" height="415" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
 </div> 
 
 ## 🛠️ Herramientas para el Manejo de Datos en Linux
