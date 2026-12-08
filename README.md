@@ -36,6 +36,14 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 
 Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysql/)
 
+## 🎯 Índice del Curso:
+- Capítulo 1 (Inicial): Verificación de instalación y conexión con DBeaver CE.
+- Capítulo 2 (Inicial): Creación de bases de datos, tablas e inserción de datos.
+- Capítulo 3 (Intermedio): Consultas, filtrado y ordenamiento de datos.
+- Capítulo 4 (Intermedio): Relaciones entre tablas y consultas combinadas (JOIN).
+- Capítulo 5 (Avanzado): Funciones de agregación, agrupamiento y transacciones.
+
+
 
 <img width="128" height="128" alt="mysql-logo-1" src="https://github.com/user-attachments/assets/638c0967-289f-4327-b22b-a3ba8cadb291" />
 
