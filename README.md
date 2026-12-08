@@ -19,7 +19,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
    ```bash
    python3 -m venv venv
    source venv/bin/activate
-<img width="800" height="100" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
+<img width="1000" height="100" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
 
 ## 🛠️ Herramientas para el Manejo de Datos en Linux
 
