@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+cd ~/Analisis-Datos
+cat > .gitignore << 'EOF'
 # Entorno virtual
 venv/
 venv.bak/
@@ -18,8 +19,5 @@ Thumbs.db
 # Dumps de bases de datos
 bases_de_datos/*.sql
 !bases_de_datos/nueva_base_estructura.sql
-
-=======
-# Ignorar dumps con datos reales
-bases_de_datos/*.sql
-bases_de_datos/nueva_base_estructura.sql
+EOF
+cat -n .gitignore
