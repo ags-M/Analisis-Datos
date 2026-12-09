@@ -36,7 +36,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 | 🐍 **Python + Pandas**            | Lee, procesa y exporta `.csv`/`.xlsx`   | Análisis automático y repetitivo       |
 | 🐧 **Comandos Linux** (`awk`)     | Procesan archivos de texto/CSV rápido   | Tareas simples en terminal             |
 
-:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:
+______________________________________________________________________________________________________________________________________________________________________________
 
 Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysql/)
 
