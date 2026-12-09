@@ -32,6 +32,16 @@ CREATE TABLE `pacientes` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Tabla de pacientes';
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `pacientes`
+--
+
+LOCK TABLES `pacientes` WRITE;
+/*!40000 ALTER TABLE `pacientes` DISABLE KEYS */;
+INSERT INTO `pacientes` VALUES (1,'Ana','García','1985-03-12','Hipertensión','Enalapril'),(2,'Luis','Martínez','1990-07-25','Diabetes tipo 2','Metformina'),(3,'Carla','Pérez',NULL,NULL,NULL),(4,'Marta','López','1978-11-02','Asma','Salbutamol');
+/*!40000 ALTER TABLE `pacientes` ENABLE KEYS */;
+UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
