@@ -51,6 +51,14 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 
 
 
+
+
+
+
+
+
+
+
 <img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
 
 
