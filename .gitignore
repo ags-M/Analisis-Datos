@@ -13,3 +13,9 @@ __pycache__/
 # Sistema operativo
 .DS_Store
 Thumbs.db
+
+# Dumps de bases de datos
+bases_de_datos/*.sql
+!bases_de_datos/nueva_base_estructura.sql
+
+!bases_de_datos/nueva_base_estructura.sql
