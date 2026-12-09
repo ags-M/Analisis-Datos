@@ -93,7 +93,4 @@ Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -
 ```bash
 mysql -u root -p -e "CREATE DATABASE nueva_base;"
 mysql -u root -p nueva_base < bases_de_datos/nueva_base_estructura.sql
-mysql -u root -p -e "CREATE DATABASE nueva_base;"
-mysql -u root -p nueva_base < bases_de_datos/nueva_base.sql
-   
 
