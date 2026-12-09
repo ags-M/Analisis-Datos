@@ -56,7 +56,7 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 
 
 
-<img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
+
 
 
 
@@ -72,7 +72,7 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13- 
 [Debian](https://www.debian.org/index.es.html) <img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/24de2316-780e-4b52-84ab-5ddcdae73e35" />
 
-
+<img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
 
 
 
