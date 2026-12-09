@@ -27,6 +27,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 <div align="center">  
 <img width="640" height="430" alt="Data_Science" src="https://github.com/user-attachments/assets/d0b81631-e261-4a30-99d9-db56b2992fa4" />
 </div> 
+<img width="1024" height="589" alt="estructura" src="https://github.com/user-attachments/assets/74fff20a-b842-48f0-83a7-6f1a5680277c" />
 
 ## 🛠️ Herramientas para el Manejo de Datos en Linux
 
