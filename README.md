@@ -73,7 +73,9 @@ Dentro de mis objetivos estoy aprendiendo [MySQL](https://www.mysql.com/why-mysq
 <img width="128" height="128" alt="beaver-head" src="https://github.com/user-attachments/assets/9a60ec6a-278f-4662-9275-c750072a437d" /> [DBeaver](https://dbeaver.io/)
 
 <img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/24de2316-780e-4b52-84ab-5ddcdae73e35" />
-Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13-[Debian](https://www.debian.org/index.es.html) 
+Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13-
+
+[Debian](https://www.debian.org/index.es.html) 
 
 
 
