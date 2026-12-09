@@ -30,7 +30,10 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 <div align="center">
 <img width="640" height="430" alt="estructura" src="https://github.com/user-attachments/assets/74fff20a-b842-48f0-83a7-6f1a5680277c" />
 </div>
-## 🛠️ Herramientas para el Manejo de Datos en Linux
+
+______________________________________________________________________________________________________________________________________________________________________________
+
+## 🛠️ Herramientas para el Manejo de Datos en Linux, para hacer ANALISIS DE DATOS
 
 | Herramienta                       | Qué hace                                | Cuándo usarla                          |
 |:----------------------------------|:----------------------------------------|:---------------------------------------|
