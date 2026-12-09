@@ -1,4 +1,8 @@
 
+<div align="center">
+<img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
+</div>
+
 # 📊 Análisis de Datos con Python 💻⚕️
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos utilizando Python.
@@ -73,7 +77,7 @@ Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -
 
 
 
-<img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
+
 
 
 
