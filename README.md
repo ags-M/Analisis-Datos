@@ -1,6 +1,6 @@
 
 <div align="center">
-<img width="525" height="175" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
+<img width="525" height="75" alt="inteligencia-Artificial" src="https://github.com/user-attachments/assets/ca102fe9-c021-4471-aff3-3dc992b567ed" />
 </div>
 
 # 📊 Análisis de Datos con Python 💻⚕️
