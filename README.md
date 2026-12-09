@@ -85,11 +85,14 @@ Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -
 
 ## 🗄️ Base de datos
 
-- `bases_de_datos/nueva_base.sql`: dump completo de la base `nueva_base` (estructura + datos).
+- `bases_de_datos/nueva_base_estructura.sql`: estructura de la base `nueva_base` (sin datos).
+- `bases_de_datos/pacientes.csv`: datos de la tabla `pacientes` en formato CSV (visible como tabla en GitHub).
 
-### Restaurar la base
+### Restaurar la estructura
 
 ```bash
+mysql -u root -p -e "CREATE DATABASE nueva_base;"
+mysql -u root -p nueva_base < bases_de_datos/nueva_base_estructura.sql
 mysql -u root -p -e "CREATE DATABASE nueva_base;"
 mysql -u root -p nueva_base < bases_de_datos/nueva_base.sql
    
