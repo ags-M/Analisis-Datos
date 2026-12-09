@@ -83,6 +83,14 @@ Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -
 
 
 
+## 🗄️ Base de datos
 
+- `bases_de_datos/nueva_base.sql`: dump completo de la base `nueva_base` (estructura + datos).
+
+### Restaurar la base
+
+```bash
+mysql -u root -p -e "CREATE DATABASE nueva_base;"
+mysql -u root -p nueva_base < bases_de_datos/nueva_base.sql
    
 
