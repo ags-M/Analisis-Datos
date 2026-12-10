@@ -83,11 +83,10 @@ ________________________________________________________________________________
 [DBeaver](https://dbeaver.io/)
 
 <img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/24de2316-780e-4b52-84ab-5ddcdae73e35" />
-
 [Debian](https://www.debian.org/index.es.html)
-
-
 🐧💻 Distribución: Debian Trixie -13- 
+
+
 Utilizo LINUX-GNU como Sistema Operativo.<img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" />
 
 
