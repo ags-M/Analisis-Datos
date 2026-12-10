@@ -2,6 +2,8 @@
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos utilizando Python.
 
+Apoya a [freecodecamp.org](https://www.freecodecamp.org/espanol/) 
+
 ## 🎯 Objetivo
 Adquirir competencias sólidas en programación y análisis de datos, con el fin de aplicarlas en el sector salud y desarrollar proyectos freelance.
 
