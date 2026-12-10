@@ -3,4 +3,5 @@
 #!y puede incluir condiciones, ordenamientos y agrupamientos.
 
 SELECT * FROM pacientes; #! con esta sentencia se seleccionan todos los registros de la tabla pacientes, mostrando todas las columnas de la misma.
-SELECT nombre, apellido, edad FROM pacientes: #! con esta sentencia identificamos las columnas id, nombre, apellido y edad de la tabla paciente.
+SELECT nombre, apellido, edad FROM pacientes; #! con esta sentencia identificamos las columnas id, nombre, apellido y edad de la tabla paciente.
+
