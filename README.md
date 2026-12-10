@@ -55,7 +55,7 @@ ________________________________________________________________________________
   
 <img width="128" height="128" alt="mysql-logo-1" src="https://github.com/user-attachments/assets/638c0967-289f-4327-b22b-a3ba8cadb291"/>
 
-[SQL -Tutorial](https://www.w3schools.com/sql/)
+- [SQL -Tutorial](https://www.w3schools.com/sql/)
 
 
 
@@ -80,7 +80,7 @@ ________________________________________________________________________________
 
 <img width="128" height="128" alt="beaver-head" src="https://github.com/user-attachments/assets/9a60ec6a-278f-4662-9275-c750072a437d"/> 
 
-[DBeaver](https://dbeaver.io/)
+- [DBeaver](https://dbeaver.io/)
 
 
 - Utilizo LINUX-GNU como Sistema Operativo.<img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" />
