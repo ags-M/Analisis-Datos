@@ -86,7 +86,8 @@ ________________________________________________________________________________
 
 [Debian](https://www.debian.org/index.es.html)
 
-Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13-
+Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13- <img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" />
+
 
 
 
