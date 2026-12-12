@@ -3,7 +3,7 @@
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos:
 
-1ro.- se estudiará Python, 
+1ro.- se estudiará [Python](https://github.com/ags-M/Python-First-Principles-Thinking) 
 
 2do.- se estudiará [mySQL](https://www.w3schools.com/sql/) ver abajo de esta pagina 🎯 Indice del Curso
 
