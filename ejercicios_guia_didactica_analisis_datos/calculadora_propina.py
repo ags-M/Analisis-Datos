@@ -19,6 +19,30 @@ tipo de dato conviene para cada variable (el numero de personas es
 entero, los montos son float).
 
 """
-monto_total_cuenta = float(input("Ingresa el monto total de la cuenta: "))
-porcentaje_propina = int(input("ingresa el porcentaje de la propina: 10 o 15 o 20: "))
-cantidad_personas = int(input("Ingresa el numero de personas que comieron: "))
+# === CALCULADORA DE PROPINAS ===
+
+# 1. ENTRADA
+monto_cuenta = float(input("Ingresá el monto total de la cuenta: $"))
+porcentaje = int(input("Elegí el porcentaje de propina (10, 15 o 20): "))
+personas = int(input("Ingresá la cantidad de personas: "))
+
+# 2. PROCESAMIENTO
+monto_propina = monto_cuenta * (porcentaje / 100)
+total_pagar = monto_cuenta + monto_propina
+pago_persona = total_pagar / personas
+
+# 3. SALIDA
+print(f"\n📋 RESUMEN DE LA MESA:")
+print(f"   Propina:          ${monto_propina:.2f}")
+print(f"   Total a pagar:    ${total_pagar:.2f}")
+print(f"   Pago por persona: ${pago_persona:.2f}")
+
+# 4. EVALUACIÓN DE GENEROSIDAD
+print("\n💬 Evaluación:")
+if porcentaje < 10:
+    print("   → Propina justa")
+elif porcentaje <= 15:
+    print("   → Buena propina")
+else:
+    print("   → ¡Excelente propina!")
+
