@@ -3,11 +3,11 @@
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos:
 
-1ro.- estudio sobre: [Python](https://github.com/ags-M/Python-First-Principles-Thinking) 
+1ro.- estudio sobre: [Python](https://github.com/ags-M/Python-First-Principles-Thinking) asimismo se estudia por medio de un curso integral que organice con la IA: [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
 
 2do.- estudio sobre: [mySQL](https://www.w3schools.com/sql/) ver abajo de esta pagina 🎯 Indice del Curso
 
-Por medio de la IA organice un curso integral con la  [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
+
 
 <img width="248" height="131" alt="freecodecamp" src="https://github.com/user-attachments/assets/248f3c41-c383-4588-97d1-4ce9e681132a" />
 
