@@ -1,22 +1,59 @@
-cd ~/Analisis-Datos
-cat > .gitignore << 'EOF'
-# Entorno virtual
-venv/
-venv.bak/
+# ============================================
+# .gitignore - Repositorio Analisis-Datos
+# Autor: ags | NOVA 🌟
+# ============================================
 
-# Caché de Python
+# 🐍 Python
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
 
-# VS Code
+# 🌿 Entornos virtuales (NO subirlos nunca)
+venv/
+.venv/
+env/
+ENV/
+.venv*/
+
+# 📓 Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# 🖥️ VSCode (configuración personal)
 .vscode/
+*.swp
+*.swo
+*~
 
-# Sistema operativo
+# 🪟 Archivos de sistema
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Dumps de bases de datos
-bases_de_datos/*.sql
-!bases_de_datos/nueva_base.sql
-EOF
+# 📊 Archivos temporales y de cache
+*.tmp
+*.log
+*.bak
+.cache/
+
+# 🗄️ Bases de datos locales (si generás SQLite u otros)
+*.db
+*.sqlite
+*.sqlite3
+
+# 🔑 Claves y credenciales (seguridad)
+.env
+.env.local
+*.key
+*.pem
+
+# 📦 Archivos comprimidos temporales
+*.zip
+*.tar.gz
+*.rar
