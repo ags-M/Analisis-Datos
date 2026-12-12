@@ -47,7 +47,7 @@ ________________________________________________________________________________
 | 📊 **LibreOffice Calc**           | Abre y edita archivos `.xlsx` y `.csv`  | Ver/editar datos visualmente           |
 | 🐍 **Python + Pandas**            | Lee, procesa y exporta `.csv`/`.xlsx`   | Análisis automático y repetitivo       |
 | 🐧 **Comandos Linux** (`awk`)     | Procesan archivos de texto/CSV rápido   | Tareas simples en terminal             |
-| 📈 **Matplotlib                   | Crea gráficos estáticos (líneas, barras)| Visualizar tendencias y distribuciones |
+| 📈 **Matplotlib**                 | Crea gráficos estáticos (líneas, barras)| Visualizar tendencias y distribuciones |
 
 ______________________________________________________________________________________________________________________________________________________________________________
 
