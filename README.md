@@ -1,7 +1,9 @@
 
 # 📊 Análisis de Datos con Python 💻⚕️
 
-Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos: 1ro.- se estudiará Python y segundo se estudiará [mySQL](https://www.w3schools.com/sql/) ver abajo de esta pagina 🎯 Indice del Curso
+Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos: 
+1ro.- se estudiará Python, 
+2do.- se estudiará [mySQL](https://www.w3schools.com/sql/) ver abajo de esta pagina 🎯 Indice del Curso
 
 Por medio de la IA organice un curso con la  [guía_didáctica_analisis_datos](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
 
