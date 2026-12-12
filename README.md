@@ -3,7 +3,7 @@
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos:
 
-1ro.- estudio sobre: 🐍 [Python](https://github.com/ags-M/Python-First-Principles-Thinking) asimismo se estudia por medio de un curso integral que organice con la IA: [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
+1ro.- estudio sobre: 🐍 [Python](https://github.com/ags-M/Python-First-Principles-Thinking). Ver curso integral que organice con la IA: [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
 
 2do.- estudio sobre: [mySQL](https://www.w3schools.com/sql/), por una parte, y tambien estudio de [sentencias](https://github.com/ags-M/Analisis-Datos/tree/main/Statements_Sentencias), explicadas didacticamente, por la otra. Ademas ver abajo de esta pagina 🎯 Indice del Curso
 
