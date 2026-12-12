@@ -3,7 +3,7 @@
 
 Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino en el desarrollo de habilidades para el análisis de datos:
 
-1ro.- estudio sobre: [Python](https://github.com/ags-M/Python-First-Principles-Thinking) asimismo se estudia por medio de un curso integral que organice con la IA: [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
+1ro.- estudio sobre: 🐍 [Python](https://github.com/ags-M/Python-First-Principles-Thinking) asimismo se estudia por medio de un curso integral que organice con la IA: [guía_didáctica_analisis_datos_con Python](https://github.com/ags-M/AnalisisDatos/blob/main/guia_didactica_analisis_datos_python.pdf)
 
 2do.- estudio sobre: [mySQL](https://www.w3schools.com/sql/) ver abajo de esta pagina 🎯 Indice del Curso
 
@@ -40,7 +40,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 
 ______________________________________________________________________________________________________________________________________________________________________________
 
-## 🛠️ Herramientas para el Manejo de Datos en Linux, para hacer ANALISIS DE DATOS con Python (librerías):
+## 🛠️ Herramientas para el Manejo de Datos en Linux, para hacer ANALISIS DE DATOS con 🐍 Python (librerías):
 
 | Herramienta                       | Qué hace                                | Cuándo usarla                          |
 |:----------------------------------|:----------------------------------------|:---------------------------------------|
