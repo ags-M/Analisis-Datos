@@ -46,3 +46,48 @@ elif porcentaje <= 15:
 else:
     print("   → ¡Excelente propina!")
 
+"""
+Desafío adicional:
+Extendé la calculadora de propinas para que, si la cantidad de personas es
+cero, muestre el mensaje "No se puede dividir entre cero" en vez de
+intentar la division. 
+Despues agrega un descuento del 5% si el monto
+supera los $5000. Esto te hace pensar en validaciones y en reglas de
+negocio combinadas, dos temas que profundizamos en la semana 2.
+"""
+# === CALCULADORA DE PROPINAS CON DESCUENTO ===
+
+# 1. ENTRADA
+monto_cuenta = float(input("Ingresá el monto total de la cuenta: $"))
+porcentaje = int(input("Elegí el porcentaje de propina (10, 15 o 20): "))
+personas = int(input("Ingresá la cantidad de personas: "))
+
+# 2. VALIDACIÓN: división por cero
+if personas == 0:
+    print("\n⚠️  No se puede dividir entre cero")
+else:
+    # 3. VALIDACIÓN: descuento por cuenta mayor a $5000
+    if monto_cuenta > 5000:
+        descuento = monto_cuenta * 0.05  # 5% de descuento
+        monto_cuenta = monto_cuenta - descuento
+        print(f"\n🎁 Descuento aplicado: ${descuento:.2f}")
+    
+    # 4. PROCESAMIENTO
+    monto_propina = monto_cuenta * (porcentaje / 100)
+    total_pagar = monto_cuenta + monto_propina
+    pago_persona = total_pagar / personas
+    
+    # 5. SALIDA
+    print(f"\n📋 RESUMEN DE LA MESA:")
+    print(f"   Propina:          ${monto_propina:.2f}")
+    print(f"   Total a pagar:    ${total_pagar:.2f}")
+    print(f"   Pago por persona: ${pago_persona:.2f}")
+    
+    # 6. EVALUACIÓN DE GENEROSIDAD
+    print("\n💬 Evaluación:")
+    if porcentaje < 10:
+        print("   → Propina justa")
+    elif porcentaje <= 15:
+        print("   → Buena propina")
+    else:
+        print("   → ¡Excelente propina!")
