@@ -1,7 +1,5 @@
-** Ejercitacion con Python sobre Analisis de Datos"
-Se expondran 120 ejercicios 
 
-# 📊 Ejercitación de Análisis de Datos - relacionados con UCIN
+** 📊 Ejercitación de Análisis de Datos - relacionados con UCIN**
 
 > 120 ejercicios progresivos de Análisis de Datos aplicados al contexto clínico de la **Unidad de Cuidados Intensivos Neonatales (UCIN)**.
 > Diseñados para practicar Python desde lo básico hasta el análisis estadístico avanzado.
