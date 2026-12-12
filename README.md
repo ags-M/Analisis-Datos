@@ -40,7 +40,7 @@ El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácti
 
 ______________________________________________________________________________________________________________________________________________________________________________
 
-## 🛠️ Herramientas para el Manejo de Datos en Linux, para hacer ANALISIS DE DATOS
+## 🛠️ Herramientas para el Manejo de Datos en Linux, para hacer ANALISIS DE DATOS con Python (librerías):
 
 | Herramienta                       | Qué hace                                | Cuándo usarla                          |
 |:----------------------------------|:----------------------------------------|:---------------------------------------|
