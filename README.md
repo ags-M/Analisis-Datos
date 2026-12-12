@@ -15,7 +15,7 @@ Bienvenido a mi portafolio de aprendizaje. Este repositorio documenta mi camino 
 
 
 ## 🎯 Objetivo
-Adquirir competencias sólidas en programación y análisis de datos, con el fin de aplicarlas en el sector salud y desarrollar proyectos freelance.
+Adquirir competencias sólidas en programación y análisis de datos, con el fin de aplicarlas y desarrollar proyectos freelance.
 
 ## 📁 Estructura del Repositorio
 El proyecto está organizado en 3 niveles progresivos, con 40 ejercicios prácticos cada uno:
